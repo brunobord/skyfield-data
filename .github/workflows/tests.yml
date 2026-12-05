@@ -20,6 +20,8 @@ jobs:
           - '3.11'
           - '3.12'
           - '3.13'
+          - '3.14'
+          - '3.15'
         include:
           # No Python 2.6, 2.7 in Github Actions
           # - python_version: 2.6
@@ -34,6 +36,10 @@ jobs:
             tox-env: py312
           - python_version: 3.13
             tox-env: py313
+          - python_version: 3.14
+            tox-env: py314
+          - python_version: 3.15
+            tox-env: py315
 
     name: "Python ${{ matrix.python_version }}"
     steps:
