@@ -3,6 +3,7 @@
 ## master (unreleased)
 
 * Upgraded `finals2000A.all` file, which has expired. Thanks to @Deuchnord for the reminder.
+* Dropped support for Python 3.8, Python 3.9.
 
 ## 7.0.0 (2025-08-26)
 
