@@ -2,7 +2,7 @@
 
 ## master (unreleased)
 
-Nothing here yet.
+* Upgraded `finals2000A.all` file, which has expired. Thanks to @Deuchnord for the reminder.
 
 ## 7.0.0 (2025-08-26)
 
